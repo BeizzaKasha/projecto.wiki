@@ -7,7 +7,7 @@ the client side.
 ### main game loop, send and get the information from the game server.
 ## **built_all**:
 ### gets a list of pickled objects.
-###convert all objects in list to sprites that can print on screen, then prints all sprites on screen. uses class Demo_print to convert all object to sprites.
+### convert all objects in list to sprites that can print on screen, then prints all sprites on screen. uses class Demo_print to convert all object to sprites.
 ## **Demo_print**:
 ### a class inside class client. only have init function witch gets: position, size, angle, color and name. and create a sprite from what he gets, and a text sprite of the name.
 ## **mov**:
